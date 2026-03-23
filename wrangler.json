@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "zen-cf",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "61f52859-a5ae-43e0-a644-383f742bed42",
+			"database_name": "zen-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
